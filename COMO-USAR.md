@@ -4,7 +4,7 @@ Para instalar, veja a [página do app](README.md).
 
 ## Usar
 
-Fechado, o notch é uma linha com um brilho dentro. Com o mouse perto, ou com algo no mural, vira uma ilha com o buraco negro, a logo do Axol5519, no centro; o que está no mural gira em volta dele, e as miniaturas ficam à direita. Depois de uns dez segundos sem nada acontecer, ele desacelera e para, para não gastar bateria; o mouse por perto, um arraste ou a música o acordam.
+Fechado, o notch é uma linha com um brilho dentro. Com o mouse a 8 px dele, ou com algo no mural, vira uma ilha com o buraco negro, a logo do Axol5519, no centro; o que está no mural gira em volta dele, e as miniaturas ficam à direita. Depois de uns dez segundos sem nada acontecer, ele desacelera e para, para não gastar bateria; o mouse por perto, um arraste ou a música o acordam.
 
 Aberto, tem duas linhas. A de cima fica em volta do buraco negro: à esquerda dele, **Refs**, **Mural** e **Notas**; à direita, **Tirar print**, **Gravar a tela** e o menu `⋯`. Nas pontas, a data e a música. O nome de cada ícone aparece ao apontar, e ele gira até virar 3D. A linha de baixo é da aba aberta: nas refs, buscar, trocar de pasta e ver todas as pastas; nas notas, buscar, trocar entre **Notas** e **Tarefas** e escrever uma nova.
 
@@ -26,6 +26,7 @@ O notch nasce no meio do topo, e dá para levá-lo a qualquer ponto das quatro b
 - A menos de 48 px do meio ou de uma ponta, ele é puxado para lá: o contorno se enche e, no meio, uma linha fina confirma o centro. Fora disso, fica exatamente onde você soltar.
 - `Esc` durante o arraste devolve ao lugar de antes.
 - Embaixo, a gaveta cresce para cima. Nas laterais, o notch fechado fica em pé e a gaveta sai de lado, com o conteúdo na posição de sempre.
+- No topo, encostar o mouse na beirada da tela abre na hora; em cima da ilha, é preciso ficar um instante, para não atrapalhar as abas do navegador.
 - Fora do topo, o mouse precisa parar um instante na faixa para abrir: ali ele costuma passar a caminho da barra de tarefas ou da barra de rolagem.
 - Ele também vai para outro monitor, e volta ao mesmo lugar quando o app reabre. Sem aquele monitor, fica no principal até ele voltar.
 - No menu `⋯`, **Mudar de lugar** leva a qualquer borda, ou de volta ao centro, sem arrastar.
