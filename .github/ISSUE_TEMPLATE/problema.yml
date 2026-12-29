@@ -1,0 +1,35 @@
+name: Relatar um problema / Report a problem
+description: Algo não funcionou como devia. Something didn’t work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta página é pública: não ponha senhas, chaves nem dados pessoais, e confira o que aparece nos prints.
+        This page is public: leave out passwords, keys and personal data, and check what your screenshots show.
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu? / What happened?
+      description: Conte o que você fez, passo a passo, e o que esperava. Tell us what you did, step by step, and what you expected.
+      placeholder: Arrastei uma imagem do navegador até o topo, e o notch abriu mas não guardou.
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Axol5519 / Axol5519 version
+      description: Está em Configurações do Windows, Aplicativos instalados. It’s in Windows Settings, Installed apps.
+      placeholder: 0.1.0
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+  - type: textarea
+    id: mais
+    attributes:
+      label: Algo mais? / Anything else?
+      description: Print ou vídeo, mais de um monitor, zoom da tela, notch fora do topo. Screenshot or video, more than one monitor, display scale, notch away from the top.
