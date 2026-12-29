@@ -6,7 +6,7 @@ Português · [English](CHANGELOG.en.md)
 
 Ajustes no menu.
 
-- A versão do app aparece no menu `⋯`, ao lado de **Sobre**.
+- O número da versão agora aparece no menu `⋯`, ao lado de **Sobre**.
 - **Abrir pasta das refs** agora tem um ícone de pasta.
 
 ## 0.1.0
