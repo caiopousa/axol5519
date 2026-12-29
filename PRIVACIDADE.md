@@ -41,7 +41,7 @@ A chave da IA e o token do Raindrop ficam cifrados pelo Windows, ligados à sua 
 ## Como parar e excluir
 
 - **IA e Raindrop**: desconecte no menu `⋯`. A chave é excluída do computador. Para ela deixar de valer, cancele-a também no site do serviço. O que já foi enviado ao Raindrop continua lá.
-- **Tudo**: desinstale o app e exclua as duas pastas acima. Desinstalar sozinho não exclui as refs nem os ajustes.
+- **Tudo**: desinstale o app, em `⋯` e **Desinstalar**, e exclua as duas pastas acima. Desinstalar sozinho não exclui as refs nem os ajustes.
 
 ## Mudanças
 

@@ -52,7 +52,7 @@ Dá para trocar os atalhos em `⋯` e **Atalhos**. O resto está em [como usar](
 ## Privacidade
 
 - **Sem conta, sem servidor e sem medição de uso.** Quem fez o app não recebe nada do que você guarda.
-- **Suas refs e notas** ficam em `Documentos\Axol5519`, e os ajustes, em `%APPDATA%\Axol5519`. Para apagar tudo, desinstale o app e exclua as duas pastas.
+- **Suas refs e notas** ficam em `Documentos\Axol5519`, e os ajustes, em `%APPDATA%\Axol5519`. Para apagar tudo, desinstale o app, em `⋯` e **Desinstalar**, e exclua as duas pastas.
 - **Sem você pedir**, o app só fala com o GitHub, para procurar e baixar versões novas. Fora o endereço IP, que todo site vê, nada no pedido identifica você ou o computador.
 - **Ao guardar um link ou uma imagem do navegador**, ele busca a prévia no site de origem.
 - **A IA e o Raindrop** só recebem algo se você conectar um deles.

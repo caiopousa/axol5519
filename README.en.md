@@ -54,7 +54,7 @@ You can change the shortcuts in the `⋯` menu.
 ## Privacy
 
 - **No account, no server, no usage tracking.** Whoever made the app receives nothing of what you save.
-- **Your refs and notes** live in `Documents\Axol5519`, and your settings in `%APPDATA%\Axol5519`. To erase everything, uninstall the app and delete both folders.
+- **Your refs and notes** live in `Documents\Axol5519`, and your settings in `%APPDATA%\Axol5519`. To erase everything, choose **Uninstall** in the `⋯` menu and delete both folders.
 - **Without you asking**, the app only talks to GitHub, to look for and download new versions. Apart from your IP address, which every site sees, nothing in the request identifies you or your computer.
 - **When you save a link or an image from the browser**, it fetches the preview from the original site.
 - **AI and Raindrop** only receive something if you connect them.
