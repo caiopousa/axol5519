@@ -8,7 +8,7 @@ O notch para Windows. Arraste uma imagem, link, arquivo ou texto até a borda da
 
 **[Baixar para Windows](https://github.com/caiopousa/axol5519/releases/latest/download/Axol5519-instalador.exe)** · [Como usar](COMO-USAR.md) · [Novidades](CHANGELOG.md)
 
-Gratuito, sem conta e sem anúncio, em português e em inglês. **Nova na 0.1.0:** a primeira versão pública.
+Gratuito, sem conta e sem anúncio, em português e em inglês. **Nova na 0.1.1:** a versão do app aparece no menu, ao lado de Sobre.
 
 ## O que faz
 

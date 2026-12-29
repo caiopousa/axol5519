@@ -2,6 +2,13 @@
 
 Português · [English](CHANGELOG.en.md)
 
+## 0.1.1
+
+Ajustes no menu.
+
+- A versão do app aparece no menu `⋯`, ao lado de **Sobre**.
+- **Abrir pasta das refs** agora tem um ícone de pasta.
+
 ## 0.1.0
 
 A primeira versão pública.

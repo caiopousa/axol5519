@@ -2,6 +2,13 @@
 
 [Português](CHANGELOG.md) · English
 
+## 0.1.1
+
+Menu tweaks.
+
+- The app version shows in the `⋯` menu, next to **About**.
+- **Open the refs folder** now has a folder icon.
+
 ## 0.1.0
 
 The first public version.

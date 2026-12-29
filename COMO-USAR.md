@@ -85,7 +85,7 @@ Em `⋯` e **Atalhos**, clique numa função e aperte as teclas. Elas valem em q
 
 ### Sobre
 
-No menu `⋯`, **Sobre** mostra o que o app faz, com uma animação para cada função. Arraste, clique nas bolinhas ou use `←` e `→`. Na primeira vez que o app abre, ele aparece sozinho.
+No menu `⋯`, **Sobre** mostra o que o app faz, com uma animação para cada função, e a versão instalada aparece ao lado do nome. Arraste, clique nas bolinhas ou use `←` e `→`. Na primeira vez que o app abre, ele aparece sozinho.
 
 **Testar agora** abre a função de verdade. Se você desistir do print ou da gravação, volta ao Sobre na hora. Se terminar, ele espera a próxima vez que abrir o notch, por dez minutos.
 
