@@ -70,6 +70,23 @@ A lista completa está em [privacidade](PRIVACIDADE.md).
 - O Raindrop é só de ida: o que mudar lá não volta para cá.
 - As refs e as notas não são cifradas. Quem usa a sua conta do Windows consegue abri-las.
 
+## Como foi feito
+
+O Axol5519 é feito com **Electron**: a interface é uma página web, em HTML, CSS e JavaScript, dentro de uma janela sem bordas presa à borda da tela. Não usa framework de interface.
+
+| Parte | Como é feita | Por quê |
+| --- | --- | --- |
+| Interface e animações | HTML, CSS e JavaScript puros | Cada interação é ajustada à mão, sem depender de biblioteca |
+| Buraco negro | Desenhado pela placa de vídeo | Fica em movimento sem pesar no processador |
+| Print | Uma cópia congelada da tela | Você escolhe o pedaço com calma, sem nada mudar por baixo |
+| Gravação | Comprimida pelo próprio app, em MP4 comum (H.264 e AAC) | Abre em qualquer lugar, e cortar não perde qualidade |
+| Texto na imagem e música tocando | Recursos do próprio Windows | Nada sai do computador |
+| Refs e notas | Arquivos comuns, em pastas comuns | Continuam seus sem o app: as notas são `.md`, e as refs, os arquivos originais |
+| Chaves da IA e do Raindrop | Cifradas pelo Windows | Só a sua conta do Windows consegue abrir |
+| Atualização | Pelas Releases desta página | Baixa só o que mudou entre uma versão e outra |
+
+O preço dessa escolha é o tamanho: o instalador passa de 100 MB porque leva um navegador inteiro dentro. As bibliotecas usadas estão nos [créditos](CREDITOS.txt).
+
 ## Achou um problema?
 
 [Conte o que aconteceu](https://github.com/caiopousa/axol5519/issues/new/choose). A página é pública, então não ponha senhas, chaves nem dados pessoais.

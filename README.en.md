@@ -72,6 +72,23 @@ The full list is in the [privacy page, in Portuguese](PRIVACIDADE.md).
 - Raindrop is one way: what you change there doesn’t come back here.
 - Refs and notes aren’t encrypted. Anyone using your Windows account can open them.
 
+## How it’s made
+
+Axol5519 is built with **Electron**: the interface is a web page, in HTML, CSS and JavaScript, inside a borderless window that sticks to the edge of the screen. It uses no interface framework.
+
+| Part | How it’s made | Why |
+| --- | --- | --- |
+| Interface and animations | Plain HTML, CSS and JavaScript | Every interaction is tuned by hand, with no library in between |
+| Black hole | Drawn by the graphics card | It keeps moving without loading the processor |
+| Screenshot | A frozen copy of the screen | You pick the area calmly, and nothing changes underneath |
+| Recording | Compressed by the app itself, as a standard MP4 (H.264 and AAC) | It opens anywhere, and trimming loses no quality |
+| Text in images and the music playing | Features built into Windows | Nothing leaves your computer |
+| Refs and notes | Ordinary files, in ordinary folders | They stay yours without the app: notes are `.md`, and refs are the original files |
+| AI and Raindrop keys | Encrypted by Windows | Only your Windows account can open them |
+| Updates | Through the Releases on this page | It downloads only what changed between versions |
+
+The price of this choice is size: the installer is over 100 MB because it carries a whole browser inside. The libraries used are in the [credits](CREDITOS.txt).
+
 ## Found a problem?
 
 [Tell us what happened](https://github.com/caiopousa/axol5519/issues/new/choose), in English or Portuguese. The page is public, so leave out passwords, keys and personal data.
