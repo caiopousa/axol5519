@@ -1,10 +1,10 @@
 # Novidades
 
+Português · [English](CHANGELOG.en.md)
+
 ## 0.1.0
 
 A primeira versão pública.
-
-**Novo**
 
 - Guardar imagens, links, arquivos e textos arrastando até a borda da tela, com pastas, etiquetas e busca por palavra ou cor.
 - Print de área, janela ou tela toda, com fundo, seta, texto e desfoque. Também copia o texto e as cores da tela.

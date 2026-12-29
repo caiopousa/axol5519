@@ -6,7 +6,7 @@ The notch for Windows. Drag an image, link, file or text to the edge of your scr
 
 ![An image is dragged to the top of the screen, the notch opens with its options and saves the image](docs/midia/demo.gif)
 
-**[Download for Windows](https://github.com/caiopousa/axol5519/releases/latest/download/Axol5519-instalador.exe)** · [How to use it, in Portuguese](COMO-USAR.md) · [What’s new, in Portuguese](CHANGELOG.md)
+**[Download for Windows](https://github.com/caiopousa/axol5519/releases/latest/download/Axol5519-instalador.exe)** · [How to use it, in Portuguese](COMO-USAR.md) · [What’s new](CHANGELOG.en.md)
 
 Free, no account, no ads, in English and Portuguese. **New in 0.1.0:** the first public version.
 
