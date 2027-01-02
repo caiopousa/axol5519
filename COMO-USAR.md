@@ -8,9 +8,13 @@ Fechado, o notch é uma linha com um brilho dentro. Com o mouse a 8 px dele, ou 
 
 Aberto, tem duas linhas. A de cima fica em volta do buraco negro: à esquerda dele, **Refs**, **Mural** e **Notas**; à direita, **Tirar print**, **Gravar a tela** e o menu `⋯`. Nas pontas, a data e a música. O nome de cada ícone aparece ao apontar, e ele gira até virar 3D. A linha de baixo é da aba aberta: nas refs, buscar, trocar de pasta e ver todas as pastas; nas notas, buscar, trocar entre **Notas** e **Tarefas** e escrever uma nova.
 
+Logo acima das refs, um botão diz a ordem delas: **Mais recentes** ou **Mais antigas**, pela data em que cada uma entrou. Um clique troca, a seta vira junto, e a escolha fica guardada. Ele some onde a ordem não é por data: na busca por cor e na visão de todas as pastas.
+
 Quem não usa print e gravação pode ocultar os dois: clique em um deles com o botão direito e escolha **Ocultar print e gravação**, ou desligue **Mostrar print e gravação** no menu `⋯`. Eles vão para o alto do menu, os atalhos continuam valendo, e ficam dois ícones de cada lado do buraco negro.
 
 **Arrastando algo até o notch**, do buraco negro saem bolinhas, na mesma ordem das abas: Guardar nas refs, A IA escolhe a pasta (com uma IA conectada), Colar no mural e Guardar e anotar. Soltar no próprio buraco cola no mural. Com um texto ou um link, **Criar nota** toma o lugar de Guardar e anotar.
+
+Um arquivo que já é uma ref não entra de novo: o aviso diz **Isso já está nas refs**, marca a ref que existe e oferece **Guardar cópia**. Vale para o arquivo idêntico, com qualquer nome; a mesma foto em outro tamanho ou formato conta como outra. Já um arquivo diferente com o nome de uma ref da mesma pasta entra com um número no fim, e o aviso diz o nome que ficou.
 
 ### Mudar de idioma
 
@@ -59,7 +63,7 @@ Se a sua barra de tarefas some sozinha, ela e o notch disputam a mesma borda. Ne
 | Criar uma pasta | **Nova pasta**, no fim da visão de todas as pastas |
 | Buscar | Comece a digitar, ou `Ctrl+F`. Com uma pasta aberta, as refs dela vêm primeiro; o `×` no nome da pasta busca em tudo por igual, e `Esc` volta para ela. A busca continua lá por dez minutos depois de fechar. As notas e tarefas com as mesmas palavras aparecem numa linha antes das refs: um clique abre a nota já no trecho |
 | Buscar por cor | O anel colorido dentro da busca. Também vale escrever `azul`, `cadeira vermelha` ou `#D6A1D6` |
-| Quando nada aparece | A lupa mostra palavras parecidas que existem nas suas refs, com a imagem na lente. Na busca por cor, as três cores mais próximas que você tem ficam em órbita: um clique busca por ela. Numa pasta vazia, clique nas refs sem pasta para levá-las, e de novo para tirar |
+| Quando nada aparece | A lupa mostra palavras parecidas que existem nas suas refs, com a imagem na lente. Na busca por cor, a cor que falta vira um círculo tracejado, entre as cores mais próximas que você tem: um clique numa delas busca por ela. Numa pasta vazia, clique nas refs sem pasta para levá-las, e de novo para tirar |
 | Passar pelos tons | Com as refs abertas, gire a roda do mouse sobre o buraco negro, clique nele, arraste em volta dele ou use as setas com ele em foco. As refs daquele tom acendem; ao sair, viram uma busca. `Esc` ou um clique no centro desiste. A roda sobre o anel colorido da busca faz o mesmo |
 | Excluir, desfazer | `Delete` ou arraste até o buraco negro: ele suga a ref. `Ctrl+Z` traz de volta pelo mesmo caminho |
 | Esconder tudo | Segure o buraco negro: o anel se completa, tudo é sugado e só ele fica. Clique nele, tire o mouse ou aperte `Esc` para devolver. Nada é excluído |
@@ -123,7 +127,7 @@ A primeira aba tem duas partes. **Notas** são textos em markdown, e cada uma é
 | Escrever na nota | Clique na linha: o cursor cai na letra clicada. `Enter` cria outra, `Esc` termina. Arrastar sobre o texto seleciona para copiar |
 | Formatar | Marque um texto e uma barrinha aparece com negrito, itálico, código, link, título, lista e tarefa. Clicar de novo tira. Escrevendo, valem `Ctrl+B`, `Ctrl+I` e `Ctrl+K` |
 | Formatar escrevendo | `# ` título, `- ` lista, `[] ` tarefa, `1. ` numerada, `> ` citação, `**negrito**`, `*itálico*`, código entre crases e `[nome](endereço)` |
-| Agir sem abrir | O botão direito em uma nota ou tarefa da lista: fixar, texto grande, mostrar no Explorador e excluir; nas tarefas, também marcar como feita e trocar o horário |
+| Agir sem abrir | O botão direito em uma nota ou tarefa da lista: fixar, texto grande, mostrar na pasta e excluir; nas tarefas, também marcar como feita e trocar o horário |
 | Horário em uma linha | `@` abre os horários prontos, ou escreva, como `@amanhã 9h`. Clique no horário para trocar ou tirar |
 | Fixar | O alfinete: a próxima tarefa e a conta aparecem no notch fechado |
 | Ler de longe | **Texto grande**: a nota ocupa a gaveta inteira |
@@ -133,7 +137,7 @@ Na última hora antes de um lembrete, uma lua gira em volta do buraco negro como
 
 ## Data e música
 
-O dia fica no alto do notch aberto; passe o mouse para ver a data completa. Quando algo toca, a capa e o título aparecem à direita, com barrinhas que se mexem. Com o mouse em cima, a capa pausa e toca, e surgem a música anterior e a próxima, quando o app aceita. Um clique no título abre o app. Com o notch fechado, o brilho pulsa enquanto há música.
+O dia fica no alto do notch aberto; passe o mouse para ver a data completa. Quando algo toca, a capa e o título aparecem à direita. O botão de pausar e tocar fica sempre à vista, em cima da capa; com o mouse em cima surgem a música anterior e a próxima, quando o app aceita. Um título que não cabe passa uma vez por inteiro quando você abre o notch com a música tocando, a cada toque em pausar ou tocar, e com o mouse em cima dele. Um clique no título abre o app. Com o notch fechado, o brilho pulsa enquanto há música.
 
 Clique na música para ir até o app que está tocando, mesmo minimizado ou só na bandeja. No navegador vem a janela dele, mas nem sempre a aba certa. Com o botão direito dá para pausar e para fechar o app, como no ✕ da janela dele. Fechar não aparece para navegadores, porque levaria todas as abas junto.
 

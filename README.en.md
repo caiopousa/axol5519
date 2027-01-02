@@ -8,7 +8,7 @@ The notch for Windows. Drag an image, link, file or text to the edge of your scr
 
 **[Download for Windows](https://github.com/caiopousa/axol5519/releases/latest/download/Axol5519-instalador.exe)** · [How to use it, in Portuguese](COMO-USAR.md) · [What’s new](CHANGELOG.en.md)
 
-Free, no account, no ads, in English and Portuguese. **New in 0.1.1:** the version number shows in the menu, next to About.
+Free, no account, no ads, in English and Portuguese. **New in 0.2.0:** a ref’s image opens over the whole screen, refs can be sorted by date, and the app tells you when a file is already saved.
 
 ## What it does
 
